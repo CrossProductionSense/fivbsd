@@ -1,0 +1,44 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+*.xlsx
+### IntelliJ IDEA ###
+.idea/
+*.iwsз
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+.env
+config.json
+dependency-reduced-pom.xml
+logs/*
+**/preview/*
+**/.DS_Store
+.env
